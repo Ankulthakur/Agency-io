@@ -1,0 +1,6 @@
+trusted by llogo use this css
+
+w-32 grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition-all
+
+
+api key b963837b-4ecd-4667-9fb0-e510fcc337c3
