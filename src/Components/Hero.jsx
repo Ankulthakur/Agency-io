@@ -36,7 +36,7 @@ const Hero = () => {
           viewport={{once:'true'}}
         className='reletive '>
             <img src={assets.hero_img} alt="" className='w-full max-w-6xl' />
-             <img src={assets.bgImage1} alt="" className=' absolute w-4xl h-3xl ml-90 -top-40 sm: -top100 sm:right-70 dark:hidden -z-1' />
+             
         </motion.div>
     </div>
   )
